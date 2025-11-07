@@ -1,0 +1,6 @@
+*.map
+*.bin
+*.lst
+*.hex
+*.elf
+ch32fun/generated*
